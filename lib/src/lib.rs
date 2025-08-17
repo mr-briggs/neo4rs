@@ -445,7 +445,7 @@ pub use crate::errors::{
 pub use crate::graph::{query, Graph};
 pub use crate::query::Query;
 pub use crate::row::{Node, Path, Point2D, Point3D, Relation, Row, UnboundedRelation};
-pub use crate::stream::RowStream;
+pub use crate::stream::{DetachedRowStream, RowStream};
 pub use crate::txn::Txn;
 pub use crate::types::serde::{
     DeError, EndNodeId, Id, Indices, Keys, Labels, Nodes, Offset, Relationships, StartNodeId,
